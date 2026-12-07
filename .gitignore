@@ -1,0 +1,20 @@
+# macOS files
+.DS_Store
+
+# Compiled applications and build files
+*.app/
+*.dSYM/
+*.o
+build/
+obj/
+DerivedData/
+
+# Xcode personal settings and schemes
+xcuserdata/
+*.xcuserstate
+*.xcscheme
+
+# API credentials
+.env
+.env.*
+secrets.json
