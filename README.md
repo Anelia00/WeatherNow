@@ -7,7 +7,7 @@ WeatherNow is a desktop weather application developed using C++ and openFramewor
 The application integrates WeatherAPI.com to provide real-time weather information and a three-day weather forecast for locations worldwide. It features a modern graphical user interface designed to provide a simple and interactive user experience.
 
 ## Features
-
+ 
 - Interactive city search
 - Real-time weather information
 - Three-day weather forecast
