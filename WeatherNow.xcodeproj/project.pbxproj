@@ -16,7 +16,7 @@
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
-			dstSubfolderSpec = 6;
+			dstSubfolderSpec = 6; 
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
